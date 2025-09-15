@@ -1,0 +1,17 @@
+body {
+ background-color: rgb(76, 132, 184);   text-align: center;
+}
+
+.p1 {
+    font-size: large;
+    font-size: 25px;
+}
+
+#div1 {
+    display: inline-block;
+    text-align: left;
+    border: solid black 1px;
+    width: 500px;
+    height: auto;
+    background-color: aliceblue;
+}
